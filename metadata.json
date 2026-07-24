@@ -1,0 +1,6 @@
+{
+  "name": "Singh Cycle & Hardware",
+  "description": "Ultra-premium multi-category e-commerce super app and website combining a luxury bicycle showroom, professional hardware marketplace, and instant grocery supermarket.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
